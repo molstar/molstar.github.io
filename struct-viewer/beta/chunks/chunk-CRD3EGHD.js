@@ -1,0 +1,1 @@
+var e="pdbe",r="pdbe-structure-quality-report",t="pdbe.quality",n={preferredAssembly:"pdbe.preferred-assembly",domains:"pdbe.domains"},a={summary:"https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary",domains:"https://www.ebi.ac.uk/pdbe/api/mappings/sequence_domains"};export{e as a,r as b,t as c,n as d,a as e};

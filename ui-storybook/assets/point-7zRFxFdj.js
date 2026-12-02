@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{d as n,u as r}from"./base-b8UTfPES.js";import{r as i,s as a}from"./element-symbol-Bb08-Gld.js";import{n as o,t as s}from"./point-BTV17ff3.js";var c=t({Point:()=>l}),l;function u(){return(u=e((()=>{o(),a(),n(),l={structure:{representations:[s],themes:{color:[i],size:[r]}}}})))()}export{u as n,c as r,l as t};

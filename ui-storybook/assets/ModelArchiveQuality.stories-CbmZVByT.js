@@ -1,0 +1,11 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{t}from"./types-DqKBLTWx.js";import{n,s as r,t as i}from"./extension-entries-etXW83wg.js";import{n as a,r as o}from"./extension-story-voCz1ZuV.js";var s,c,l,u,d,f,p;function m(){return(m=e((()=>{r(),n(),o(),s={title:`Viewer/Extensions/Model Archive quality`,parameters:{layout:`fullscreen`}},c=i.modelArchiveQuality,l={example:`AF-P04637-F1-model_v6.bcif`},u=async e=>{await e.plugin.extensions.load(`model-archive`),await e.viewer.run(`structure.apply-preset`,{preset:`ext:model-archive-plddt`,mode:`replace`,target:{structures:[e.structure()],select:{all:!0}}}),await e.viewer.run(`sequence.show`,{structure:e.structure()}),await e.viewer.run(`sequence.set-tracks`,{tracks:[`ruler`,`letters`,t]}),await e.tick()},d=a({entry:c,load:l,steps:u},[`check: the model colored by pLDDT: dark blue (very high), light blue, yellow and orange (very low), the disordered tails orange; the sequence band shows "Confidence" under the letters in the same bands.`]),f=a({entry:c,load:l,width:`380px`,height:`720px`,steps:u},[`check: at 380 px the canvas and the band fit; nothing overflows.`]),p=[`Plddt`,`Narrow`],d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`extensionStory({
+  entry,
+  load: model,
+  steps: colored
+}, ['check: the model colored by pLDDT: dark blue (very high), light blue, yellow and orange (very low), the disordered tails orange; the sequence band shows "Confidence" under the letters in the same bands.'])`,...d.parameters?.docs?.source},description:{story:`The preset applied: the model in pLDDT's four bands, the confidence track under the letters.`,...d.parameters?.docs?.description}}},f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`extensionStory({
+  entry,
+  load: model,
+  width: '380px',
+  height: '720px',
+  steps: colored
+}, ['check: at 380 px the canvas and the band fit; nothing overflows.'])`,...f.parameters?.docs?.source},description:{story:`Narrow: the sheet.`,...f.parameters?.docs?.description}}}})))()}m();export{f as Narrow,d as Plddt,p as __namedExportsOrder,s as default};

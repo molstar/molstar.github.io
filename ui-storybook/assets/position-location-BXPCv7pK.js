@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{s as t}from"./mat4-CKNr-JXi.js";import{t as n}from"./linear-algebra-B3XK0F-M.js";function r(e,n){return{kind:`position-location`,position:e?t.clone(e):t(),normal:n?t.clone(n):t()}}function i(e){return!!e&&e.kind===`position-location`}function a(){return(a=e((()=>{n()})))()}export{a as n,i as r,r as t};

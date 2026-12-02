@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t,n,r,i,a;function o(){return(o=e((()=>{t=`rcsb`,n=`rcsb.validation`,r={geometryQuality:`rcsb-geometry-quality`,densityFit:`rcsb-density-fit`,randomCoilIndex:`rcsb-random-coil-index`},i=`rcsb-clashes`,a={showClashes:`rcsb.show-clashes`,selectClashes:`rcsb.select-clashes`}})))()}export{r as a,n as i,a as n,o,t as r,i as t};

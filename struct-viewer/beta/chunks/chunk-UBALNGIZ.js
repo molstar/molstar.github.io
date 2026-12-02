@@ -1,0 +1,1 @@
+import{d,g as s}from"./chunk-YPX4ESRJ.js";import{e as i,f as a}from"./chunk-SGZ3LKNF.js";var V=i.identity(),l=a();function n(t,e,o,r,c){return a.add(l,e,o),i.targetTo(t,e,l,r),i.setTranslation(t,e),i.scale(t,t,c)}function f(t,e,o,r,c,p){s.addPrimitive(t,n(V,e,o,r,c),d(p))}export{f as a};

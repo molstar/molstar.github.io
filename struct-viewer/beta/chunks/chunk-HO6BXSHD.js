@@ -1,0 +1,1 @@
+import{f as t}from"./chunk-SGZ3LKNF.js";function c(e,n){return e==="orthographic"?1/(2*Math.tan(n/2)):1/(2*Math.sin(n/2))}function u(e,n,r,a){let o=t.sub(t(),n,e),d=c(r,a);return t.scaleAndAdd(o,e,o,d)}function i(e,n,r,a){let o=t.sub(t(),n,e),d=c(r,a)||1;return t.scaleAndAdd(o,e,o,1/d)}export{u as a,i as b};

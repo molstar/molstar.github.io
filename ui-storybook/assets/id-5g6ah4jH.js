@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t,n;function r(){return(r=e((()=>{t=`create-structure-focus-representation`,n=`ms-plugin.${t}`})))()}export{t as n,r,n as t};

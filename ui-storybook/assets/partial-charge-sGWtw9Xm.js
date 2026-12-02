@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{Br as t,zr as n}from"./structure-LenJSKoQ.js";var r;function i(){return(i=e((()=>{t(),(function(e){let t=e.Descriptor={name:`atom_partial_charge`};e.Provider=n.create(t)})(r||={})})))()}export{i as n,r as t};

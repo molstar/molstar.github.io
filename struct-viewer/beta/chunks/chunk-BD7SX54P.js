@@ -1,0 +1,1 @@
+import{ma as n,qa as a}from"./chunk-DT3IHN37.js";import{j as r}from"./chunk-ZM7EYYM2.js";var p=r.add4,c;(P=>{function b(i=2048,m=1024,o){let t=r.create(Float32Array,4,m,o?o.positionGroup.ref.value.array:i);return{add:(e,u,s,d)=>{p(t,e,u,s,n(d))},getPoints:()=>{let e=r.compactTrimmed(t);return a.fromPositionGroup(e,t.elementCount,o)}}}P.create=b})(c||={});export{c as a};

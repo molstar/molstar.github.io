@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t}from"./adapters-zTaZGTcd.js";function n(e,n){let r=[...e];for(let e of n)r=e.kind===`format-runtime`?t(r,e.runtime):[...r,e];return r}function r(){return(r=e((()=>{})))()}export{n,r as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t;function n(){return(n=e((()=>{(function(e){function t(e){return e}e.create=t;function n(e,t){if(t.customDurationMs)return t.customDurationMs;let n=t.definition.getDuration?.(t.params,e);if(n?.kind===`fixed`)return n.durationMs}e.getDuration=n})(t||={})})))()}export{n,t};

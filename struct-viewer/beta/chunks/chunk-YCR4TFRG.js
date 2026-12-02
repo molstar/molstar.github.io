@@ -1,0 +1,1 @@
+var t="command-language",r="PyMOL and VMD commands",e="command-language.tab.console",a=[{id:"pymol-script",label:"PyMOL script",category:"script",extensions:["pml"],binary:!1,command:"script.open"},{id:"vmd-script",label:"VMD script",category:"script",extensions:["tcl","vmd"],binary:!1,command:"script.open"}];export{t as a,r as b,e as c,a as d};

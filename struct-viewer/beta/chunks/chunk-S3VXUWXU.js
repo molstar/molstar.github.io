@@ -1,0 +1,1 @@
+var a=[["cartoon","Cartoon"],["ball-and-stick","Ball & Stick"],["spacefill","Spacefill"],["molecular-surface","Molecular surface"],["gaussian-surface","Gaussian surface"]],e=[[14767961,"Red"],[15896107,"Orange"],[15583560,"Yellow"],[5873999,"Green"],[5142951,"Blue"],[11565729,"Purple"],[10253663,"Brown"],[12234924,"Grey"]];export{a,e as b};

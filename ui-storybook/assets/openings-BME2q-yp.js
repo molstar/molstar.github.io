@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e,t,[n,r]){e.runCommand(`address.focus`,{address:`/data/${t}/(range :from ${n} :to ${r})`})}var n,r,i,a,o,s;function c(){return(c=e((()=>{n=[100,250],r=[16e4,3e5],i=[4e5,7e5],a=e=>t(e,`chr1`,n),o=e=>t(e,`chr`,r),s=e=>t(e,`chr`,i)})))()}export{a as i,o as n,s as r,c as t};

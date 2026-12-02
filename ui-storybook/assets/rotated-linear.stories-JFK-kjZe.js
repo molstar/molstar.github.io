@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{b as t,t as n}from"./src-D4D9o02-.js";import{n as r,t as i}from"./example-root-4abE7Iih.js";var a,o,s;function c(){return(c=e((()=>{n(),r(),a={title:`Examples/Plasmid/Rotated linear view`},o={render:()=>i(t.find(e=>e.id===`rotated-linear`))},s=[`RotatedLinearView`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(PlasmidViews.find(v => v.id === 'rotated-linear')!)
+}`,...o.parameters?.docs?.source},description:{story:`The published record in tracks from inside bla over the origin to past lacZα: a \`range\` that starts after it ends,
+two pieces meeting at the seam with no break, every feature whole. The range's start is the one param to set: the
+Editing story does it as a patch.`,...o.parameters?.docs?.description}}}})))()}c();export{o as RotatedLinearView,s as __namedExportsOrder,a as default};

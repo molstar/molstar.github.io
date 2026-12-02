@@ -1,0 +1,3 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{t,y as n}from"./src-D4D9o02-.js";import{n as r,t as i}from"./example-root-4abE7Iih.js";var a,o,s,c;function l(){return(l=e((()=>{t(),r(),a=n.find(e=>e.id===`tracks`),o={title:`Examples/p53/Tracks`},s={render:()=>i(a)},c=[`Tracks`],s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(view)
+}`,...s.parameters?.docs?.source},description:{story:`p53's letters, its domains in lanes and a conservation signal: scroll and zoom the canvas, hover a domain.`,...s.parameters?.docs?.description}}}})))()}l();export{s as Tracks,c as __namedExportsOrder,o as default};

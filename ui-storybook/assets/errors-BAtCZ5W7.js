@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e,t,n,i,a){return new r(e,t,n,a,i===void 0?void 0:{cause:i})}function n(e){return e instanceof Error&&typeof e.code==`string`}var r;function i(){return(i=e((()=>{r=class extends Error{constructor(e,t,n,r,i){super(t,i),this.code=e,this.detail=n,this.data=r,this.name=`CodedError`}}})))()}export{i as n,n as r,t};

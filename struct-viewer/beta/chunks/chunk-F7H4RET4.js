@@ -1,0 +1,1 @@
+function i(f,s){let n=f.state.data;for(let e=n.cells.get(s)?.transform.parent;e;){let t=n.cells.get(e);if(!t)return;let r=t.obj?.type.name;if((r==="Structure"||r==="Model")&&!t.transform.transformer.definition?.isDecorator)return e;let o=t.transform.parent;if(o===e)return;e=o}}export{i as a};

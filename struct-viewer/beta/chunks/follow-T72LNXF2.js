@@ -1,0 +1,1 @@
+import"./chunk-VC46IEJQ.js";async function o(n,s){if(s.snapshotKey)return{data:{ran:await n.apply(s.snapshotKey)},message:`Showing "${s.snapshotKey}"`};let t=await n.runLinks(s.commands,"struct.snapshot.link-failed","a visual"),a=t.length>0;return{changed:a,data:{ran:t},message:a?"Followed the link":"The link runs nothing"}}export{o as followLink};

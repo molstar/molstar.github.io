@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e,t){let n=t.target;return n===e||!!n&&n.parentNode===e&&n.nodeName===`CANVAS`}function n(){return(n=e((()=>{})))()}export{t as n,n as t};

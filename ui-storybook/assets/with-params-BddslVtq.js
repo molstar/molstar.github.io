@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e,t,n,r){let i=e=>e.kind===t&&e.id===n?{...e,params:{...e.params,...r}}:e.children?{...e,children:e.children.map(i)}:e;return i(e)}function n(){return(n=e((()=>{})))()}export{t as n,n as t};

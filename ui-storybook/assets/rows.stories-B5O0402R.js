@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{m as t,t as n}from"./src-D4D9o02-.js";import{n as r,t as i}from"./example-root-4abE7Iih.js";var a,o,s;function c(){return(c=e((()=>{n(),r(),a={title:`Features/Rows`},o={render:()=>i(t.find(e=>e.id===`columns`))},s=[`Columns`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(FeatureViews.find(v => v.id === 'columns')!)
+}`,...o.parameters?.docs?.source},description:{story:`Data columns beside the rows of the Pfam globin seed: the species as text and the class as a chip on the left
+(UniProt's, from a file joined by row key; an organism with no class rank has an empty cell), the identity to the
+reference row, the residues as a bar and the UniProt entry's whole length on the right, after the last numbers. Hover a cut species: it reads whole. Click a title to order the rows by
+it (an arrow marks it), again for the other direction; undo goes back. Narrow the window: the right columns yield
+first, each down to a floor and then hidden, then the left; a chip above the rows counts those hidden.`,...o.parameters?.docs?.description}}}})))()}c();export{o as Columns,s as __namedExportsOrder,a as default};

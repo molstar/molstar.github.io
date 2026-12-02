@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{b as t,t as n}from"./src-D4D9o02-.js";import{n as r,t as i}from"./example-root-4abE7Iih.js";var a,o,s;function c(){return(c=e((()=>{n(),r(),a={title:`Examples/Plasmid/Ring at scale`},o={render:()=>i(t.find(e=>e.id===`scale`))},s=[`RingAtScale`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(PlasmidViews.find(v => v.id === 'scale')!)
+}`,...o.parameters?.docs?.source},description:{story:`A generated 200 kb construct with 2,000 features on both strands, a tenth of them across the origin, as a ring with
+its linear detail. The features show in the detail; on the ring, past its lanes (the 200 across the origin lie over
+one position), each strand's features are its density, a band round the ring.`,...o.parameters?.docs?.description}}}})))()}c();export{o as RingAtScale,s as __namedExportsOrder,a as default};

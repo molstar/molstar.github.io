@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t,n;function r(){return(r=e((()=>{t=`g3d.position`,n={id:`g3d`,label:`G3D`,category:`other`,extensions:[`g3d`],binary:!0}})))()}export{t as n,r,n as t};

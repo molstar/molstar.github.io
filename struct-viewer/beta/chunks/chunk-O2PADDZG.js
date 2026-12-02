@@ -1,0 +1,1 @@
+import{g as d}from"./chunk-FDD2WAGF.js";var n=new WeakMap;function r(t,e){n.set(t,e),d(()=>{n.get(t)===e&&n.delete(t)})}function a(t){let e=n.get(t)?.value;if(!e)return;let o=e.indexOf("/");return o<0?e:e.slice(0,o)}export{r as a,a as b};

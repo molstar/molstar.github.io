@@ -1,0 +1,1 @@
+var e=class extends Error{constructor(d,n,t,s,i){super(n,i);this.code=d;this.detail=t;this.data=s;this.name="CodedError"}};function a(r,o,d,n,t){return new e(r,o,d,t,n===void 0?void 0:{cause:n})}function u(r){return r instanceof Error&&typeof r.code=="string"}export{a,u as b};

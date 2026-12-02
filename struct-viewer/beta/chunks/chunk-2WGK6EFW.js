@@ -1,0 +1,1 @@
+function a(...t){return y(t)}function y(t){let r=new Set;for(let e of t)for(let n of Object.keys(e))r.add(n);let o={};for(let e of r){let n=t.map(s=>s[e]).filter(s=>s!==void 0);o[e]=n.every(Array.isArray)?i(n):y(n)}return o}function i(t){let r=[],o=new Set;for(let e of t)for(let n of e)o.has(n)||(o.add(n),r.push(n));return r}export{a};

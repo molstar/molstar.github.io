@@ -1,0 +1,14 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{s as t}from"./model-BxDlfbum.js";import{t as n}from"./reactive-CC9dIcdU.js";import{n as r,t as i}from"./manager-CBmiKIxC.js";import{lt as a,s as o}from"./registry-CwTs2_wf.js";import{n as s,t as c}from"./jsx-runtime-DeFC4CPr.js";import{n as l,t as u}from"./tooltip-BbqNqSrv.js";import{i as d,n as f,r as p,t as m}from"./keys-model-B9rB83gt.js";import{l as h,s as g}from"./support-CYVrEnc0.js";function _(){let e=new i({context:new t({}).asReadonly,formats:{get:()=>void 0}});return e.register([y(`menu.open`,`Command menu`,`App`,{key:`k`,mod:!0}),y(`help.open`,`Help`,`App`,{key:`?`}),y(`view.reset`,`Reset the camera`,`View`,{key:`r`,alt:!0}),y(`view.focus`,`Focus on the selection`,`View`,{key:`f`}),y(`step.next`,`Next step`,`Playback`,{key:`ArrowRight`}),y(`step.previous`,`Previous step`,`Playback`,{key:`ArrowLeft`}),y(`look.cartoon`,`Show as cartoon`,`Look`,{key:`c`,alt:!0}),y(`look.color`,`Color by chain`,`Look`,{key:`c`,alt:!0}),y(`export.image`,`Save an image`,`Export`),y(`export.session`,`Save the session`,`Export`)]),e}var v,y,b,x,S;function C(){return(C=e((()=>{n(),g(),u(),o(),d(),f(),r(),c(),v={title:`Views/Help`},y=(e,t,n,r)=>({id:e,title:t,category:n,...r?{shortcut:r}:{},run:()=>({})}),b=[{title:`Camera`,bindings:[{action:`Rotate`,input:[`Drag`],or:[`One finger`]},{action:`Move`,input:[`Right drag`],or:[`Two fingers`]},{action:`Zoom`,input:[`Wheel`],or:[`Pinch`]},{action:`Focus`,input:[`Click`]}]},{title:`Selection`,bindings:[{action:`Select`,input:[`Shift`,`Click`]},{action:`Add a range`,input:[`Shift`,`Alt`,`Click`]}]}],x={render:()=>h(()=>s(`div`,{ref:e=>a(l(e)),class:`msui-surface`,style:`width: 340px; margin: var(--msui-space-4); padding: var(--msui-space-1) 6px 6px;`,children:s(p,{keys:new m(_()),bindings:b,global:[{action:`Command menu`,input:[`⌘`,`K`]},{action:`Help`,input:[`?`]},{action:`Close a menu or a card`,input:[`Esc`]}]})}))},S=[`Help`],x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`{
+  render: () => story(() => <div ref={(el: HTMLElement) => onCleanup(installTooltips(el))} class="msui-surface" style="width: 340px; margin: var(--msui-space-4); padding: var(--msui-space-1) 6px 6px;">
+        <HelpView keys={new KeysModel(manager())} bindings={bindings} global={[{
+      action: 'Command menu',
+      input: ['⌘', 'K']
+    }, {
+      action: 'Help',
+      input: ['?']
+    }, {
+      action: 'Close a menu or a card',
+      input: ['Esc']
+    }]} />
+      </div>)
+}`,...x.parameters?.docs?.source},description:{story:`Help in a view's width: bindings, the keys everywhere, the commands with keys; Change keys edits them.`,...x.parameters?.docs?.description}}}})))()}C();export{x as Help,S as __namedExportsOrder,v as default};

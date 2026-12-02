@@ -1,0 +1,1 @@
+import{l as o}from"./chunk-NL5DRFJJ.js";var r=e=>e.splits&&typeof e.splits=="object"?e.splits:{};function l(e,s){let i=e.plugin.models.settings.group("layout");return{size:o(i,n=>{let t=r(n)[s];return typeof t=="number"&&t>0&&t<=1?t:void 0}),onResize:n=>{e.viewer.run("settings.set",{area:"layout",values:{splits:{...r(i.value),[s]:n}}})}}}export{l as a};

@@ -1,0 +1,1 @@
+var a=class{#r=new Map;#t=new Map;#i=new Map;register(r,e){let[t,i]="provider"in r?[this.#r,r.provider]:"format"in r?[this.#t,r.format]:[this.#i,r.type];return t.set(i,e),()=>{t.get(i)===e&&t.delete(i)}}find(r){return(r.provider!==void 0?this.#r.get(r.provider):void 0)??(r.format!==void 0?this.#t.get(r.format):void 0)??this.#i.get(r.type)}};export{a};

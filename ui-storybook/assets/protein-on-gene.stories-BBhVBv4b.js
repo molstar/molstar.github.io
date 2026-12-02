@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{t,y as n}from"./src-D4D9o02-.js";import{n as r,t as i}from"./example-root-4abE7Iih.js";var a,o,s,c;function l(){return(l=e((()=>{t(),r(),a=n.find(e=>e.id===`protein-on-gene`),o={title:`Examples/p53/Protein on its gene`},s={render:()=>i(a)},c=[`ProteinOnItsGene`],s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(view)
+}`,...s.parameters?.docs?.source},description:{story:`The gene's section follows the protein's through the codon map, reading along it on its coding pieces (each intron a
+hairline, three nucleotides a residue); its letters are read from a fixture file. A pan, a zoom or a pinch on either
+section moves both the same way: on the gene it moves the protein through the map read back.`,...s.parameters?.docs?.description}}}})))()}l();export{s as ProteinOnItsGene,c as __namedExportsOrder,o as default};

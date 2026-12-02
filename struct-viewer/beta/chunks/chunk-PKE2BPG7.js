@@ -1,0 +1,1 @@
+function p(o,s){let n=/^\s*#{1,6}[ \t]+(.+?)[ \t]*#*[ \t]*(?:\r?\n|$)/.exec(o??""),i=a=>a.trim().toLowerCase().replace(/\s+/g," "),e=n?i(n[1]):"",t=i(s??"");return!!e&&!!t&&(e.startsWith(t)||t.startsWith(e))}export{p as a};

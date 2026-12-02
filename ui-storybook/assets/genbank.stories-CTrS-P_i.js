@@ -1,0 +1,11 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{U as t,h as n,t as r}from"./src-D4D9o02-.js";import{n as i,t as a}from"./example-root-4abE7Iih.js";function o(){let e=document.createElement(`div`);e.style.cssText=`display: grid; gap: var(--msui-space-6, 24px); background: var(--msui-bg);`;let t=n.find(e=>e.id===`plasmid-gff3`);return e.append(a(s(`genbank-plasmid`),{files:!0}),a(t,{files:!0})),e}var s,c,l,u,d;function f(){return(f=e((()=>{r(),i(),s=e=>t.find(t=>t.id===e),c={title:`Features/Genome formats/GenBank`},l={render:o},u={render:()=>a(s(`genbank-misread`),{files:!0,sourceIssues:!0})},d=[`Plasmid`,`MisreadFile`],l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  render: besideGff3
+}`,...l.parameters?.docs?.source},description:{story:"The plasmid’s generated GenBank record (pUC19c turned to an origin inside bla; `fixtures/plasmid/pUC19c-rotated.gb`)\nread by the opt-in `genbank` runtime: its letters and its features from the one file, a track a feature key. The\nrecord says it is circular; bla’s `complement(join(2312..2686,1..486))` and the primer site’s join over the origin\nare one item each across it. Under it the GFF3 view of the same plasmid (Features/Files, letters and features from\ntwo files): the two draw the same (a headless test compares their draw lists). The file’s records and its head are\nprinted under the view.",...l.parameters?.docs?.description}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(view('genbank-misread'), {
+    files: true,
+    sourceIssues: true
+  })
+}`,...u.parameters?.docs?.source},description:{story:`A misread GenBank file: what parses is drawn; a remote reference, a site between two bases, a location past the
+record’s length and a malformed one are each left out (the feature, never the file), an \`a.b\` location read as its
+hull, more letters than LOCUS says (the letters win), a CONTIG assembly not read and a last record cut short; each
+said once with its line numbers (the status line under the view).`,...u.parameters?.docs?.description}}}})))()}f();export{u as MisreadFile,l as Plasmid,d as __namedExportsOrder,c as default};

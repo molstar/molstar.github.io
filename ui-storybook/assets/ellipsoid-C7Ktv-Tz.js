@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{d as t,u as n}from"./base-b8UTfPES.js";import{r,s as i}from"./element-symbol-Bb08-Gld.js";import{n as a,t as o}from"./ellipsoid-BTCFVONz.js";var s;function c(){return(c=e((()=>{a(),i(),t(),s={structure:{representations:[o],themes:{color:[r],size:[n]}}}})))()}c();export{s as Ellipsoid};

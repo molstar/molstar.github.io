@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./mat4-CKNr-JXi.js";function r(e,t){for(let n=0;n<t;n++)e.set(i,n*16);return e}var i;function a(){return(a=e((()=>{t(),i=new Float32Array(16),n.toArray(n.identity(),i,0)})))()}export{a as n,r as t};

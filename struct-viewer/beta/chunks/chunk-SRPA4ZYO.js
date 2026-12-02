@@ -1,0 +1,1 @@
+var n="zenodo",d="zenodo.home",t={list:"zenodo.list",load:"zenodo.load"},i="https://zenodo.org/api/records";function s(e){let o=e.trim();return/^\d+$/.test(o)?o:/(?:zenodo\.|\/records?\/)(\d+)(?:[/?#].*)?$/i.exec(o)?.[1]}export{n as a,d as b,t as c,i as d,s as e};

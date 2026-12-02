@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e){r.includes(e)||r.push(e)}function n(e){return r.find(t=>t.isSupported(e))}var r;function i(){return(i=e((()=>{r=[]})))()}export{i as n,t as r,n as t};

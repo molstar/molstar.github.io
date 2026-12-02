@@ -1,0 +1,9 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{t,y as n}from"./src-D4D9o02-.js";import{n as r,t as i}from"./example-root-4abE7Iih.js";var a,o,s,c,l,u;function d(){return(d=e((()=>{t(),r(),a=e=>n.find(t=>t.id===e),o={title:`Features/Text`},s={render:()=>i(a(`text`))},c={render:()=>i(a(`text-centered`))},l={render:()=>i(a(`text-under-tracks`))},u=[`Text`,`Centered`,`UnderTracks`],s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(view('text'))
+}`,...s.parameters?.docs?.source},description:{story:`The protein as text: lines of whole groups of ten wrapped to the width, a number a line and a group, its secondary
+structure and domains as thin bands under the letters (a band left out of a line it is empty on). Resize: the lines
+reflow with the first line kept at the top.`,...s.parameters?.docs?.description}}},c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(view('text-centered'))
+}`,...c.parameters?.docs?.source},description:{story:`Centered in at most 640 px, the group numbers inline in the gaps, a number at each end of a line.`,...c.parameters?.docs?.description}}},l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(view('text-under-tracks'))
+}`,...l.parameters?.docs?.source},description:{story:`A tracks overview of the domains and the protein as text under it: two layouts in one view.`,...l.parameters?.docs?.description}}}})))()}d();export{c as Centered,s as Text,l as UnderTracks,u as __namedExportsOrder,o as default};

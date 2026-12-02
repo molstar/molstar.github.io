@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e,t){t?i.set(e,t):i.delete(e)}function n(e){return i.get(e)}function r(e){return e?.capabilities.backend===`webgpu`}var i;function a(){return(a=e((()=>{i=new WeakMap})))()}export{r as i,a as n,t as r,n as t};

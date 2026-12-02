@@ -1,0 +1,1 @@
+var o=[{label:"Very high",range:"> 90",above:90,color:21462},{label:"Confident",range:"70\u201390",above:70,color:6671347},{label:"Low",range:"50\u201370",above:50,color:16767763},{label:"Very low",range:"< 50",above:Number.NEGATIVE_INFINITY,color:16743749}];function n(e){return e>=0?(o.find(a=>e>a.above)??o[o.length-1]).color:11184810}export{o as a,n as b};

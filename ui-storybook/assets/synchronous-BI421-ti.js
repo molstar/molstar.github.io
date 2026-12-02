@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";var n=t({SyncRuntimeContext:()=>i,SynchronousRuntimeContext:()=>r}),r,i;function a(){return(a=e((()=>{r=class{constructor(){this.shouldUpdate=!1,this.isSynchronous=!0}update(e,t){}},i=new r})))()}export{a as n,n as r,i as t};

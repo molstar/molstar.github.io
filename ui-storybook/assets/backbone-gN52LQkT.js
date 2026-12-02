@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{d as n,u as r}from"./base-b8UTfPES.js";import{i,r as a}from"./chain-id-pdHM4nfu.js";import{n as o,t as s}from"./backbone-Dz6vl6Tk.js";var c=t({Backbone:()=>l}),l;function u(){return(u=e((()=>{o(),i(),n(),l={structure:{representations:[s],themes:{color:[a],size:[r]}}}})))()}export{c as n,u as r,l as t};

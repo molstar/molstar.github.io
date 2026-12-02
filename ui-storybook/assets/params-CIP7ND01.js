@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{i as t,u as n}from"./object-dwjyKTg3.js";import{n as r,t as i}from"./param-definition-BKZBiBLv.js";function a(e){let t={};return n(e,(n,r)=>{t[r]=i.Color(e[r])}),t}function o(){return(o=e((()=>{r(),t()})))()}export{o as n,a as t};

@@ -1,0 +1,1 @@
+var e="anvil",n="anvil.row.membrane",r={show:"anvil.show",hide:"anvil.hide",look:"anvil.look",fit:"anvil.fit",info:"anvil.info",selectEmbedded:"anvil.select-embedded",set:"anvil.set"},o="ext:anvil-membrane",a="membrane-orientation-3d",t="anvil_computed_membrane_orientation",l=15;export{e as a,n as b,r as c,o as d,a as e,t as f,l as g};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e){return{label:`${e.representative.entry}`,description:`${e.frameCount} model${e.frameCount===1?``:`s`}`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};

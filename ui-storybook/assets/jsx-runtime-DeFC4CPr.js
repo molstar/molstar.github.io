@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{X as t,Y as n}from"./registry-CwTs2_wf.js";function r(e,t,r){return n(e,t)}var i;function a(){return(a=e((()=>{t(),i=r})))()}export{r as n,i as r,a as t};

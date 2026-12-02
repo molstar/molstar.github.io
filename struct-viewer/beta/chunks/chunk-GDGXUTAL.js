@@ -1,0 +1,1 @@
+import{c as d,e as S}from"./chunk-FDD2WAGF.js";import{i as n,j as T,r as i,s as c}from"./chunk-NL5DRFJJ.js";import{c as r,g as s}from"./chunk-KJQ3B2YU.js";function m(e,t=s){return r(e)?new T(e,t):new n(e,t)}function b(e,t){if(c(e))return e;let o=d(e);if(o){let p=S("held"),a=i(o,t);return p.onCleanup(()=>a.dispose()),a}return new n(e===void 0?t:e)}export{m as a,b};

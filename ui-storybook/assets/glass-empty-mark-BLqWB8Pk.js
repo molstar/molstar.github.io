@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./jsx-runtime-DeFC4CPr.js";import{n as r,t as i}from"./splash-1VSoinvv.js";var a;function o(){return(o=e((()=>{r(),n(),a=e=>t(i,{scale:e.compact?2:3})})))()}export{o as n,a as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t;function n(){return(n=e((()=>{t={Atom:`Atom Property`,Chain:`Chain Property`,Residue:`Residue Property`,Symmetry:`Symmetry`,Validation:`Validation`,Particle:`Particle`,Misc:`Miscellaneous`}})))()}export{n,t};

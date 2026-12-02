@@ -1,0 +1,6 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{b as t,t as n}from"./src-D4D9o02-.js";import{n as r,t as i}from"./example-root-4abE7Iih.js";var a,o,s;function c(){return(c=e((()=>{n(),r(),a={title:`Examples/Plasmid/Features across the origin`},o={render:()=>i(t.find(e=>e.id===`crossing`))},s=[`FeaturesAcrossTheOrigin`],o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  render: () => exampleStory(PlasmidViews.find(v => v.id === 'crossing')!)
+}`,...o.parameters?.docs?.source},description:{story:`The rotated variant (its origin inside bla) with a bookmark on bla (the minus strand) and one on a generated primer
+site (the plus strand), the two features that cross the origin. Click one: a single item in two runs, on the ring and
+in the detail. Focusing a bookmark moves the view to its shortest arc, over the origin (EC-12); a Shift+drag selection
+across the origin is pending.`,...o.parameters?.docs?.description}}}})))()}c();export{o as FeaturesAcrossTheOrigin,s as __namedExportsOrder,a as default};

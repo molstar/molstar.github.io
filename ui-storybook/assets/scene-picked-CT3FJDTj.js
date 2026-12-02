@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{lt as t,s as n}from"./registry-CwTs2_wf.js";function r(e,n){a.set(e,n),t(()=>{a.get(e)===n&&a.delete(e)})}function i(e){let t=a.get(e)?.value;if(!t)return;let n=t.indexOf(`/`);return n<0?t:t.slice(0,n)}var a;function o(){return(o=e((()=>{n(),a=new WeakMap})))()}export{i as n,r,o as t};

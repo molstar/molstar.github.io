@@ -1,0 +1,1 @@
+import{f as i}from"./chunk-SGZ3LKNF.js";function c(o,n){return{kind:"position-location",position:o?i.clone(o):i(),normal:n?i.clone(n):i()}}function e(o){return!!o&&o.kind==="position-location"}export{c as a,e as b};

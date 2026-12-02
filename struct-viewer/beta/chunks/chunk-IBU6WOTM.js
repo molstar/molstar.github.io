@@ -1,0 +1,1 @@
+import{a as o}from"./chunk-WWH7DBUF.js";import{f as e}from"./chunk-PDC7WWAI.js";import{rc as r}from"./chunk-26XVQRY7.js";var n={structure:{representations:[o],themes:{color:[e],size:[r]}}};export{n as a};

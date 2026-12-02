@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e){let t=e.trim();return/^\d+$/.test(t)?t:/(?:zenodo\.|\/records?\/)(\d+)(?:[/?#].*)?$/i.exec(t)?.[1]}var n,r,i,a;function o(){return(o=e((()=>{n=`zenodo`,r=`zenodo.home`,i={list:`zenodo.list`,load:`zenodo.load`},a=`https://zenodo.org/api/records`})))()}export{o as a,r as i,n,t as o,a as r,i as t};

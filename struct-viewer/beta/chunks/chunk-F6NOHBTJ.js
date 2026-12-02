@@ -1,0 +1,1 @@
+var e="assembly-symmetry",r="assembly-symmetry.row.symmetry",t={fetch:"assembly-symmetry.fetch",show:"assembly-symmetry.show",hide:"assembly-symmetry.hide",set:"assembly-symmetry.set",setAxes:"assembly-symmetry.set-axes"},o="ext:assembly-symmetry-axes";export{e as a,r as b,t as c,o as d};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./parser-DgB9uJkk.js";import{i as r,n as i,r as a,t as o}from"./parser-DOVEyvGp.js";var s;function c(){return(c=e((()=>{o(),n(),a(),s={pymol:t,vmd:r,jmol:i}})))()}c();export{s as Transpilers};

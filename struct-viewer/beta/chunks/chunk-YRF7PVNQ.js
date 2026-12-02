@@ -1,0 +1,1 @@
+var e;(r=>{function a(n){return n}r.create=a;function o(n,t){if(t.customDurationMs)return t.customDurationMs;let i=t.definition.getDuration?.(t.params,n);if(i?.kind==="fixed")return i.durationMs}r.getDuration=o})(e||={});export{e as a};
